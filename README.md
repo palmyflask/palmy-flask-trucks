@@ -6,7 +6,10 @@ A static website for a pickup truck business: featured trucks (Ford, GMC, Chevro
 
 ## Files
 
-- `index.html` — the complete website (single self-contained file, all assets inlined).
+- `index.html` — the website page.
+- `style.css` — all the website's styles.
+- `script.js` — all the website's JavaScript (chat bot, filters, configurator, fitment finder).
+- `images/` — the website's photos (trucks, wheels, gallery).
 
 ## Live site
 
